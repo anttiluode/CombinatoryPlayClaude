@@ -1,0 +1,32 @@
+bank.json: Qwen/Qwen3-1.7B L14 128 PCs
+cues: bird,shadow,winter   tag: love,home
+  0 [ top64 T=0.043] sky, wind, moon, mountain, sun, snow
+  1 [ top64 T=0.036] river, storm, rain, road, day, heart
+  2 [ top64 T=0.031] city, stream, earth, roof, wall, beach
+  3 [ top64 T=0.026] town, floor, village, path, ship, ocean
+  4 [ top64 T=0.022] church, yard, country, mouth, window, farm   unlocked: month, bedroom
+  5 [ top64 T=0.019] library, house, room, airport, garage, shop   unlocked: map
+  6 [ top64 T=0.016] home, table, desk, kitchen, bathroom, market   unlocked: market, oven, tower
+  7 [ top64 T=0.014] box, desktop, door, bedroom, bike, ceiling   unlocked: phone, gate
+  8 [ top64 T=0.012] clock, hat, wallet, bag, chest, lock
+  9 [ top64 T=0.010] watch, key, camera, boot, dress, mirror
+ 10 [ top64 T=0.010] pen, shoes, cake, knife, mirror, shirt
+ 11 [ top64 T=0.010] comb, fan, gun, keys, coin, piano   unlocked: coin, hand, money
+ 12 [ top64 T=0.010] cap, brush, ring, bench, boot, hammer   unlocked: shield
+ 13 [ top64 T=0.010] case, pin, bow, belt, pot, plate
+ 14 [ top64 T=0.010] bottle, key, glass, bin, mat, coin   unlocked: coin
+ 15 [ top64 T=0.010] bucket, sink, gate, pipe, barrel, oven   unlocked: pipe, shield
+ 16 [ top64 T=0.010] torch, hammer, pocket, flask, folder, pool   unlocked: pocket, hook, cycle
+ 17 [ top64 T=0.010] lock, wheel, tower, knife, sword, tent   unlocked: wheel
+ 18 [ top64 T=0.010] wall, roof, rock, window, block, mirror   unlocked: level
+ 19 [ top64 T=0.010] walls, road, floor, mountain, door, map   unlocked: chair, hole
+ 20 [ top64 T=0.010] doors, hands, house, roads, floor, room
+ 21 [ top64 T=0.010] houses, door, streets, rooms, clothes, boxes   unlocked: clothes, books
+ 22 [ top64 T=0.013] rooms, boxes, homes, buildings, streets, books
+ 23 [ top64 T=0.013] offices, room, shops, ships, paths, tables
+ 24 [ top64 T=0.013] office, libraries, phones, places, cities, restaurants   unlocked: places
+ 25 [ top64 T=0.011] home, shop, bedroom, hospital, college, garage   unlocked: windows, village
+ 26 [ top64 T=0.011] homes, kitchen, house, hotel, garage, bed   unlocked: business
+ 27 [  full T=0.014] residence, garden, bed, house, gym, park   unlocked: head
+ 28 [  full T=0.012] village, city, apartment, town, restaurant, estate
+ 29 [  full T=0.012] town, settlement, neighborhood, forest, lake, library

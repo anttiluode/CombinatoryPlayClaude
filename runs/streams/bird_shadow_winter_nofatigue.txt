@@ -1,0 +1,32 @@
+bank.json: Qwen/Qwen3-1.7B L14 128 PCs
+cues: bird,shadow,winter   tag: None
+  0 [ top64 T=0.043] bird, shadow, wind, winter, sky, mountain
+  1 [ top64 T=0.055] bird, wind, shadow, mountain, sky, sun
+  2 [ top64 T=0.072] bird, birds, wind, star, mountain, fly
+  3 [ b4_32 T=0.072] bird, birds, boat, fly, fish, dog
+  4 [ b4_32 T=0.072] bird, birds, animal, fish, animals, cat   unlocked: Animal, pred, bab
+  5 [ b4_32 T=0.093] bird, birds, animal, fish, animals, cat
+  6 [ b4_32 T=0.121] bird, birds, animal, fish, animals, cat
+  7 [ b4_32 T=0.158] bird, birds, animal, fish, animals, cat
+  8 [ b4_32 T=0.205] bird, birds, animal, animals, fish, cat   unlocked: bab
+  9 [ b4_32 T=0.267] bird, animal, animals, birds, fish, Animal
+ 10 [ b4_32 T=0.300] bird, animal, animals, Animal, fish, birds
+ 11 [ b4_32 T=0.300] bird, animals, animal, Animal, birds, dog
+ 12 [ b4_32 T=0.300] animals, animal, Animal, bird, creatures, birds
+ 13 [ b4_32 T=0.300] animals, animal, Animal, creatures, bird, consumers
+ 14 [ b4_32 T=0.300] animals, animal, Animal, creatures, birds, bird
+ 15 [ b4_32 T=0.300] animals, animal, Animal, creatures, characters, consumers
+ 16 [ b4_32 T=0.300] animals, animal, creatures, Animal, birds, consumers
+ 17 [ b4_32 T=0.300] animals, animal, creatures, consumers, birds, Animal
+ 18 [ b4_32 T=0.300] animals, animal, consumers, Animal, birds, creatures
+ 19 [ b4_32 T=0.300] animals, animal, consumers, birds, dogs, humans
+ 20 [ b4_32 T=0.300] animals, consumers, dogs, birds, individuals, humans
+ 21 [ b4_32 T=0.300] animals, dogs, consumers, birds, individuals, cats
+ 22 [ b4_32 T=0.300] animals, dogs, consumers, cats, individuals, birds
+ 23 [ b4_32 T=0.300] animals, consumers, dogs, cats, individuals, humans
+ 24 [ b4_32 T=0.300] animals, dogs, consumers, individuals, cats, humans
+ 25 [ b4_32 T=0.300] animals, dogs, cats, individuals, consumers, characters
+ 26 [ b4_32 T=0.300] animals, dogs, cats, consumers, individuals, characters
+ 27 [ b4_32 T=0.300] animals, cats, dogs, consumers, individuals, birds
+ 28 [ b4_32 T=0.300] dogs, animals, cats, consumers, boys, birds
+ 29 [ b4_32 T=0.300] dogs, animals, cats, boys, consumers, adults

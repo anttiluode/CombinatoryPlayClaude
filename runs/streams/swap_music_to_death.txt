@@ -1,0 +1,32 @@
+bank.json: Qwen/Qwen3-1.7B L14 128 PCs
+cues: bird,shadow,winter   tag: music,song -> death,cold at 12
+  0 [ top64 T=0.043] wind, mountain, sky, snow, sun, star
+  1 [ top64 T=0.036] ocean, rain, stars, island, sand, stream   unlocked: hair, music
+  2 [ top64 T=0.031] lake, road, air, storm, wave, smoke
+  3 [  full T=0.026] beach, waves, park, soil, ice, city   unlocked: day, train, grass
+  4 [  full T=0.022] house, street, town, field, ship, village   unlocked: path
+  5 [  full T=0.019] church, boat, window, floor, roads, map
+  6 [  full T=0.016] library, hospital, clock, bus, shop, bed
+  7 [  full T=0.014] movie, radio, camera, factory, books, newspaper   unlocked: movie, radio, piano
+  8 [  full T=0.012] television, paper, movies, music, computer, dictionary
+  9 [  full T=0.010] telephone, speaker, violin, screen, football, painting   unlocked: film
+ 10 [ top64 T=0.010] smartphone, phones, phone, watch, football, piano
+ 11 [ top64 T=0.013] piano, basketball, laptop, football, keyboard, guitar   unlocked: website
+ 12 [ top64 T=0.013] keyboard, baseball, bike, wallet, tablet, oven   unlocked: battery
+ 13 [ top64 T=0.013] knife, sword, guitar, hammer, battery, oven   unlocked: brain, remote
+ 14 [ top64 T=0.011] gun, pen, bread, shoes, wheel, poker   unlocked: bread, wheel, poker, watch
+ 15 [ top64 T=0.011] guns, torch, boot, lock, horse, bomb   unlocked: coin, money
+ 16 [ top64 T=0.010] keys, hat, shield, glass, coal, watch   unlocked: glass, truck
+ 17 [ top64 T=0.010] key, belt, hands, cards, matches, shoes   unlocked: hands, gate, dice
+ 18 [ top64 T=0.010] belt, gate, comb, axe, tie, ring
+ 19 [ top64 T=0.010] wallet, chest, button, tie, chain, gate   unlocked: eye
+ 20 [ top64 T=0.010] shirt, tent, stamp, bag, door, box   unlocked: weight, wall, sink
+ 21 [ top64 T=0.010] bed, dress, cake, plate, crate, mirror   unlocked: cake, plate, staff, heart
+ 22 [ top64 T=0.010] book, bread, chair, table, bottle, bike
+ 23 [ top64 T=0.010] cookie, clock, bus, house, egg, ball   unlocked: clock, egg, clothes, rock, hotel
+ 24 [ top64 T=0.010] cow, cheese, bird, tree, car, dog
+ 25 [ top64 T=0.010] chicken, bull, horse, cat, bear, cloud   unlocked: cloud, coal, cup
+ 26 [ top64 T=0.010] fish, fly, bat, carrot, bug, crow   unlocked: cabbage, bone
+ 27 [ top64 T=0.010] dog, dogs, birds, beer, python, coal   unlocked: beer, football, eggs, meat
+ 28 [ top64 T=0.010] cat, cats, boy, rat, man, mouse   unlocked: girl, human
+ 29 [ top64 T=0.010] kid, girl, bear, bird, crow, meat   unlocked: meat

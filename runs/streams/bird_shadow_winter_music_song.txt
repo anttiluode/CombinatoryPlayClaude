@@ -1,0 +1,32 @@
+bank.json: Qwen/Qwen3-1.7B L14 128 PCs
+cues: bird,shadow,winter   tag: music,song
+  0 [ top64 T=0.043] wind, mountain, sky, snow, sun, star
+  1 [ top64 T=0.036] ocean, rain, stars, island, sand, stream   unlocked: hair, music
+  2 [ top64 T=0.031] lake, road, air, storm, wave, smoke
+  3 [  full T=0.026] beach, waves, park, soil, ice, city   unlocked: day, train, grass
+  4 [  full T=0.022] house, street, town, field, ship, village   unlocked: path
+  5 [  full T=0.019] church, boat, window, floor, roads, map
+  6 [  full T=0.016] library, hospital, clock, bus, shop, bed
+  7 [  full T=0.014] movie, radio, camera, factory, books, newspaper   unlocked: movie, radio, piano
+  8 [  full T=0.012] television, paper, movies, music, computer, dictionary
+  9 [  full T=0.010] telephone, speaker, violin, screen, football, painting   unlocked: film
+ 10 [ top64 T=0.010] smartphone, phones, phone, watch, football, piano
+ 11 [ top64 T=0.013] piano, basketball, laptop, football, keyboard, guitar   unlocked: website
+ 12 [ top64 T=0.013] guitar, violin, bike, baseball, keyboard, tablet
+ 13 [ top64 T=0.013] violin, gun, keyboard, football, golf, knife   unlocked: paint
+ 14 [ top64 T=0.013] sword, pen, wine, oven, knife, journal   unlocked: robot
+ 15 [ top64 T=0.011] torch, shoes, hammer, brush, weapon, fan   unlocked: shirt, wheel
+ 16 [ top64 T=0.010] swing, staff, shield, brush, sock, string   unlocked: string
+ 17 [ top64 T=0.010] stick, scroll, fan, bow, stamp, ring
+ 18 [ top64 T=0.010] stake, string, hook, club, stone, switch   unlocked: switch
+ 19 [ top64 T=0.010] stamp, tack, poker, lock, flask, marker
+ 20 [ top64 T=0.010] watch, key, pin, sock, dice, arrow
+ 21 [ top64 T=0.010] keys, hat, clock, wallet, ring, mirror
+ 22 [ top64 T=0.010] book, cards, shirt, belt, box, knife   unlocked: glass, dress, gate
+ 23 [ top64 T=0.010] card, ball, cake, camera, dress, clothes
+ 24 [ top64 T=0.010] bread, cart, balls, cookie, car, egg   unlocked: letter
+ 25 [ top64 T=0.010] bed, boat, dress, basket, clothes, bird
+ 26 [ b4_32 T=0.010] bike, ship, bench, desk, table, door   unlocked: comb
+ 27 [ top64 T=0.010] chair, cup, dish, truck, shop, Based   unlocked: Based, computer, device
+ 28 [ top64 T=0.010] truck, coach, bridge, brush, wheel, train   unlocked: bridge, wheel, window
+ 29 [ top64 T=0.010] train, phone, tree, football, wall, computer

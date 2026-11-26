@@ -1,0 +1,32 @@
+bank.json: Qwen/Qwen3-1.7B L14 128 PCs
+cues: bird,shadow,winter   tag: death,cold
+  0 [ top64 T=0.043] wind, snow, sky, mountain, moon, sun
+  1 [ top64 T=0.036] storm, rain, night, blood, air, earth
+  2 [ top64 T=0.031] road, weather, heat, stream, water, lake
+  3 [  full T=0.026] street, time, soil, flood, sea, heart   unlocked: flood, grass
+  4 [  full T=0.022] floor, house, town, streets, roads, wall   unlocked: dust
+  5 [  full T=0.019] room, door, walls, village, park, ceiling   unlocked: mouth, head
+  6 [  full T=0.019] bedroom, window, bed, hotel, hall, roof
+  7 [  full T=0.016] bathroom, kitchen, hospital, apartment, ceiling, garage
+  8 [  full T=0.016] bath, shower, garden, airport, oven, sauna   unlocked: bread
+  9 [  full T=0.016] sink, bread, sauna, gym, shop, bowl
+ 10 [  full T=0.014] soup, cake, bench, bed, dish, box   unlocked: clock
+ 11 [  full T=0.012] book, beer, bus, bike, plate, bucket
+ 12 [  full T=0.010] books, paper, bag, cow, watch, boat   unlocked: church
+ 13 [  full T=0.010] shoes, clothes, cards, phone, boxes, dog   unlocked: ball
+ 14 [  full T=0.010] clothing, shirt, feet, cars, hands, hat
+ 15 [  full T=0.010] food, shirt, dress, hair, feet, money   unlocked: cheese
+ 16 [  full T=0.010] foods, meat, money, fruit, cheese, drink   unlocked: alcohol
+ 17 [  full T=0.010] fruit, drinks, meat, drugs, flowers, meals   unlocked: disease, feelings
+ 18 [  full T=0.010] drink, plant, fish, plants, liquid, flowers   unlocked: alcohol
+ 19 [  full T=0.010] fluid, milk, alcohol, leaf, seed, animal
+ 20 [  full T=0.010] blood, liquid, oil, cold, fuel, water   unlocked: cold
+ 21 [  full T=0.010] acid, death, bone, heat, mouth, salt   unlocked: life, money
+ 22 [  full T=0.010] salt, coal, poison, air, ice, electricity   unlocked: electricity, ocean, cloud
+ 23 [  full T=0.010] gold, rain, cloud, sand, sugar, snow
+ 24 [  full T=0.010] money, diamond, fire, moon, ice, light
+ 25 [  full T=0.010] coin, rock, mountain, stone, rice, wine   unlocked: hair, electricity, heart
+ 26 [  full T=0.010] coins, bomb, lock, key, cheese, sword   unlocked: sword, egg
+ 27 [  full T=0.010] cheese, clock, keys, lock, key, wallet
+ 28 [  full T=0.010] knife, bread, chocolate, phone, cookie, egg
+ 29 [  full T=0.010] oven, hammer, chicken, gun, glass, axe

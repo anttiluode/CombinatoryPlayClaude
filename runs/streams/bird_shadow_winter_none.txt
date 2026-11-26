@@ -1,0 +1,32 @@
+bank.json: Qwen/Qwen3-1.7B L14 128 PCs
+cues: bird,shadow,winter   tag: None
+  0 [ top64 T=0.043] wind, sky, mountain, snow, star, sun
+  1 [ top64 T=0.036] ocean, storm, tree, rain, stream, stars   unlocked: fly, hair
+  2 [ top64 T=0.031] road, beach, earth, air, rock, soil   unlocked: train, day, boat
+  3 [ top64 T=0.026] street, roof, field, land, house, floor
+  4 [ top64 T=0.022] room, door, streets, roads, church, airport   unlocked: airport, coast
+  5 [ top64 T=0.019] bedroom, table, desk, hall, ceiling, hotel   unlocked: hall, ceiling
+  6 [ top64 T=0.016] box, library, desktop, chair, bench, bathroom   unlocked: cabin
+  7 [ top64 T=0.014] cabinet, bike, book, barrel, basket, wallet
+  8 [ top64 T=0.012] crate, bag, bottle, bucket, laptop, cart
+  9 [ top64 T=0.010] bowl, cake, case, tent, dish, plate   unlocked: folder
+ 10 [ top64 T=0.010] glass, cap, comb, cup, knife, flask   unlocked: cycle
+ 11 [ top64 T=0.010] pen, ball, fan, pot, sock, doll
+ 12 [ top64 T=0.010] pin, key, ring, watch, knife, pipe
+ 13 [ top64 T=0.010] pipe, ring, button, file, clip, tie
+ 14 [ top64 T=0.010] wire, plug, tube, match, tile, hook
+ 15 [ top64 T=0.010] string, thread, screw, socket, tile, tape   unlocked: tissue
+ 16 [ top64 T=0.010] gear, stick, sock, tissue, torch, wheel   unlocked: screen
+ 17 [ top64 T=0.010] tack, stake, sword, hammer, hook, brush   unlocked: finger, bullet
+ 18 [ top64 T=0.010] staff, poker, stamp, gate, marker, saw
+ 19 [ top64 T=0.010] flask, shield, stage, stand, watch, shirt
+ 20 [ top64 T=0.010] torch, boot, anchor, fan, knife, holder   unlocked: anchor, shell
+ 21 [ top64 T=0.010] hat, brush, axe, tower, swing, arrow   unlocked: club
+ 22 [ top64 T=0.010] bench, bow, mirror, shirt, boat, lock   unlocked: armor
+ 23 [ top64 T=0.010] oven, chair, bed, sink, bucket, desk
+ 24 [ top64 T=0.010] table, truck, wallet, roof, barrel, bus
+ 25 [ top64 T=0.010] wall, tablet, keyboard, ship, garage, clock   unlocked: bread
+ 26 [ top64 T=0.010] walls, floor, wheel, house, tile, tree   unlocked: ball, dress
+ 27 [ top64 T=0.010] tables, doors, house, tiles, boxes, ceiling
+ 28 [ top64 T=0.010] boxes, bags, doors, papers, tiles, houses
+ 29 [ top64 T=0.010] bags, blocks, cases, houses, doors, boards
