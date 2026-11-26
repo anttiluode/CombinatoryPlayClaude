@@ -87,7 +87,36 @@ Without fatigue it never leaves: bird, birds, animal, fish, animals, cat for ste
 
 ## Results
 
-`compare.py` on 200 random cue triples is running; its numbers go here when it finishes.
+`compare.py`, 200 random cue triples from the map's ordinary words, 30 steps each
+(`runs/compare_qwen`).
+
+**Movers without a tag.** Every mover leaves a path of positions: the player's x, or a
+chain's current word.
+
+| mover | travel from the cues (1 − cos) | smoothness (cos between steps) | map regions passed (of 64) | steps standing still | words lit |
+|---|---|---|---|---|---|
+| player | 0.80 | 0.94 | 5.3 | 2% | 253 |
+| player without fatigue | 0.55 | 0.98 | 1.6 | 94% | 37 |
+| nearest-word chain | 0.98 | 0.71 | 9.0 | 0% | 30 |
+| random-of-10 chain | 0.99 | 0.61 | 8.6 | 0% | 30 |
+
+Word-to-word chains jump: each step keeps only about two thirds of the direction, and they
+cross nine regions in thirty steps. The player glides through about five, keeps 94% of its
+direction per step, and lights about 250 words on the way. Without fatigue it stands still
+94% of the time.
+
+**Same cues, different tag.** Two random tag words A and B per triple. The tag enters the
+reading as a bias, so some lean toward it is built in: the stream under A leans further
+toward A than the stream under B in 98% of triples (mean lean +0.22 against −0.28; no tag
+−0.02). The part that is not built in is how much the content changes. Under two tags the
+same cues share 15% of everything they light. Two untagged runs that differ only in noise
+share 46%. The thinker's state decides most of what the same cues open.
+
+**Tag swap at step 15** (Sol's causal test). Second half, mean cos(x, B) − cos(x, A):
+A only −0.27, A then B +0.12, B only +0.31. By these means the swapped stream covers about
+two thirds of the distance to the B-only stream in the fifteen steps after the swap (87% on
+average per triple, which weights small differences heavily). The rest is the first tag
+still carried in where x has got to: the history lingers.
 
 ## Next-token prediction, the honest comparison
 
